@@ -571,14 +571,3 @@ h2 em{text-transform:none;font-size:.9em}
 .bk-done .done-check{width:72px;height:72px;margin:0 auto 4px}
 .bk-done .receipt{margin:12px 0}
 
-/* ---------- fascia anteprima ---------- */
-:root{--bar:30px}
-.preview-bar{position:fixed;top:0;left:0;right:0;z-index:70;height:var(--bar);display:flex;align-items:center;justify-content:center;padding:0 12px;background:#1d3b7a;color:#e6eeff;font-size:12px;font-weight:600;letter-spacing:.02em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.nav{top:var(--bar)}
-.stage{padding-top:calc(var(--nav-h) + var(--bar) + 28px)}
-html{scroll-padding-top:calc(var(--nav-h) + var(--bar) + 12px)}
-@media (max-width:900px){
-  .preview-bar{font-size:10.5px;justify-content:flex-start}
-  .mobile-menu{top:calc(var(--nav-h) + var(--bar));height:calc(100dvh - var(--nav-h) - var(--bar))}
-  .stage[data-mode=wizard]{padding-top:calc(var(--nav-h) + var(--bar) + 12px)}
-}
